@@ -70,4 +70,4 @@ There is no nested archive in the ZIP.
 - RE-UE4SS by Narknon — MIT — https://github.com/UE4SS-RE/RE-UE4SS
 - `repak` by trumank — MIT / Apache-2.0 — https://github.com/trumank/repak
 
-See `BUILD.md` for rebuild steps and `INSTALL.txt` for user installation steps.
+See `BUILD.md` for rebuild steps, `MAINTENANCE.md` for the procedure after a game update, and `INSTALL.txt` for user installation steps.
