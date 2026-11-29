@@ -73,7 +73,7 @@ https://github.com/Zxldrok/BodyCam-NoBlur-Mod/releases/tag/v1.1
 
 - RE-UE4SS v4.0.0 by Narknon — MIT License — https://github.com/UE4SS-RE/RE-UE4SS (included; license in `LICENSE-UE4SS.txt`)
 - The PAK was generated with `repak` v0.2.3 by trumank — https://github.com/trumank/repak (tool not bundled with this download).
-- Game assets belong to AnkerGames. This mod is unofficial and not affiliated with them.
+- This is an unofficial fan mod.
 - **Source code and build steps:** https://github.com/Zxldrok/BodyCam-NoBlur-Mod (see `BUILD.md` in the repository).
 
 ## AI disclosure (required on Nexus Mods since 03/11/2026)

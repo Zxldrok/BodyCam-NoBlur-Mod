@@ -7,8 +7,8 @@ Each release ships **two assets**: an automatic (one-click) version and a manual
 
 | Asset | Contents | SHA-256 |
 |---|---|---|
-| `NoBlur_Updated_v1_1.zip` | Automatic: `Installer.bat`, RE-UE4SS v4.0.0 included, PAK, Lua, licenses, `SOURCE_AND_BUILD.txt` | `4c4310eb9fe5f1ada9616788345f224be959502c7c91afaf77861b53788ff7d4` |
-| `NoBlur_Updated_v1_1_Manual.zip` | Manual: **only the mod files** — PAK + `main.lua` + `MANUAL_INSTALL.txt` (no UE4SS, no installer) | `fe29a165ecde2c5d24d0cf91e28ad75bd1798d7d8292a47b40d4fa1c4da41594` |
+| `NoBlur_Updated_v1_1.zip` | Automatic: `Installer.bat`, RE-UE4SS v4.0.0 included, PAK, Lua, licenses, `SOURCE_AND_BUILD.txt` | `fa02f6aec260185a42942983b5cc6d77f5b00e5ef2e3588e3c44f983be3a5094` |
+| `NoBlur_Updated_v1_1_Manual.zip` | Manual: **only the mod files** — PAK + `main.lua` + `MANUAL_INSTALL.txt` (no UE4SS, no installer) | `04fa07e849b2fba1005546d3df8a279183e19ca671a2980da8ae2c5ac99f07a9` |
 
 ---
 
@@ -99,8 +99,7 @@ only `ue4ss\Mods\NoBlur` is added and `NoBlur : 1` is appended to your existing 
 - The PAK is built from the **current official game files**. It must be rebuilt after a game
   update that renames or changes those parameters. The rebuild script is public here.
 - This is **not** a derivative of UnBodycam. None of its files were used as a base.
-- AnkerGames assets are not included; the PAK only contains small patched copies of two current
-  game assets. Unofficial mod, not affiliated with AnkerGames.
+- The PAK contains only small patched copies of two current game assets. This is an unofficial fan mod.
 - Injection mods (UE4SS / `dwmapi.dll`) can be blocked or kick you on some servers.
 
 ## Source and build steps

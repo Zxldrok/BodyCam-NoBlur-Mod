@@ -16,8 +16,6 @@ ETAPES
 
 2. Copie pakchunk99-Mods_NoBlur_Updated_P.pak ici :
      <dossier du jeu>\Bodycam\Content\Paks\
-   Exemple :
-     C:\Users\Adrien\Desktop\Jeux\Bodycam-AnkerGames\Bodycam\Bodycam\Content\Paks\
 
 3. Desactive l'ancien PAK UnBodycam s'il est present :
    renomme pakchunk99-Mods_UnBodycam_P.pak en pakchunk99-Mods_UnBodycam_P.pak.disabled.

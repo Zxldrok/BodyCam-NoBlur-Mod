@@ -13,10 +13,7 @@ import subprocess
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPAK = os.environ.get("REPAK_EXE", os.path.join(HERE, "repak.exe"))
 # Set BODYCAM_PAKS_DIR to "<game folder>\Content\Paks" on your machine.
-PAKS_DIR = os.environ.get(
-    "BODYCAM_PAKS_DIR",
-    r"C:\Users\Adrien\Desktop\Jeux\Bodycam-AnkerGames\Bodycam\Bodycam\Content\Paks",
-)
+PAKS_DIR = os.environ.get("BODYCAM_PAKS_DIR", "")
 OUT_PAK = os.path.join(HERE, "pakchunk99-Mods_NoBlur_Updated_P.pak")
 WORK = os.path.join(HERE, "_build_work")
 STAGE = os.path.join(WORK, "input")
@@ -124,6 +121,8 @@ def patch_floats(uexp_path, indices, names, kind):
 
 
 def main():
+    if not PAKS_DIR or not os.path.isdir(PAKS_DIR):
+        raise RuntimeError("Set BODYCAM_PAKS_DIR to the game's Content\\Paks folder")
     if not os.path.isfile(REPAK):
         raise RuntimeError("repak.exe manquant à côté du script")
 

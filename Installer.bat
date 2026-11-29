@@ -1,6 +1,6 @@
 @echo off
 setlocal EnableDelayedExpansion
-title BodyCam NoBlur - Installer v1.0
+title BodyCam NoBlur - Installer v1.1
 
 set "EXE=Bodycam-Win64-Shipping.exe"
 set "PAK=pakchunk99-Mods_NoBlur_Updated_P.pak"
@@ -8,7 +8,7 @@ set "HERE=%~dp0"
 
 echo.
 echo ======================================================
-echo   BodyCam NoBlur / Face Censor Removal - Installer 1.0
+echo   BodyCam NoBlur / Face Censor Removal - Installer 1.1
 echo ======================================================
 echo.
 
@@ -25,12 +25,6 @@ rem --- Locate the game ---
 set "GAMEDIR="
 if not "%~1"=="" (
     if exist "%~1\%EXE%" set "GAMEDIR=%~1"
-)
-
-if not defined GAMEDIR (
-    if exist "%USERPROFILE%\Desktop\Jeux\Bodycam-AnkerGames\Bodycam\Bodycam\%EXE%" (
-        set "GAMEDIR=%USERPROFILE%\Desktop\Jeux\Bodycam-AnkerGames\Bodycam\Bodycam"
-    )
 )
 
 if not defined GAMEDIR (
