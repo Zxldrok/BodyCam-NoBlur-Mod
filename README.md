@@ -11,6 +11,15 @@ This mod removes both face-censoring mechanisms in Bodycam build 17/11/2026 (UE 
 
 It is built from the game's **own current assets**. No files from UnBodycam or other face-censor mods were used.
 
+## Downloads
+
+Every release provides **two assets**:
+
+- `NoBlur_Updated_vX_Y.zip` — **automatic**: one-click `Installer.bat` with RE-UE4SS included.
+- `NoBlur_Updated_vX_Y_Manual.zip` — **manual**: only the mod files (PAK + `main.lua` + `MANUAL_INSTALL.txt`), for users who already have RE-UE4SS.
+
+Latest release: https://github.com/Zxldrok/BodyCam-NoBlur-Mod/releases/tag/v1.1
+
 ## Changelog
 
 - **v1.1** — the game can re-show the `Censor Face` component and re-write post-process
@@ -28,6 +37,7 @@ It is built from the game's **own current assets**. No files from UnBodycam or o
 | `recon.lua` | Optional diagnostic script to list component names. |
 | `build_updated_mod.py` | Rebuilds the PAK from the current official game files. |
 | `INSTALL.txt` | Short user-facing installation notes. |
+| `MANUAL_INSTALL.txt` | Instructions for the manual ZIP (mod files only, no UE4SS). |
 | `NEXUS_DESCRIPTION.md` | Exact text used on the Nexus mod page. |
 | `LICENSE-UE4SS.txt` | MIT license of the bundled RE-UE4SS v4.0.0. |
 | `LICENSE-repak-MIT.txt`, `LICENSE-repak-APACHE.txt` | Licenses of `repak` v0.2.3, used at build time. |

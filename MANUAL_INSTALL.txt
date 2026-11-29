@@ -1,0 +1,70 @@
+BODYCAM - NO BLUR / FACE CENSOR REMOVAL - v1.1
+INSTALLATION MANUELLE (sans installateur, sans UE4SS inclus)
+============================================================
+
+Cette archive contient UNIQUEMENT les fichiers du mod :
+  - pakchunk99-Mods_NoBlur_Updated_P.pak   (patch des 13 parametres post-process)
+  - main.lua                               (script RE-UE4SS qui masque "Censor Face")
+
+RE-UE4SS n'est PAS inclus. Il doit deja etre installe (v4.0.0 recommande pour UE 5.5).
+Si tu n'as pas UE4SS, telecharge la version "automatique" de cette release :
+NoBlur_Updated_v1_1.zip (avec Installer.bat et UE4SS inclus).
+
+ETAPES
+------
+1. Ferme le jeu.
+
+2. Copie pakchunk99-Mods_NoBlur_Updated_P.pak ici :
+     <dossier du jeu>\Bodycam\Content\Paks\
+   Exemple :
+     C:\Users\Adrien\Desktop\Jeux\Bodycam-AnkerGames\Bodycam\Bodycam\Content\Paks\
+
+3. Desactive l'ancien PAK UnBodycam s'il est present :
+   renomme pakchunk99-Mods_UnBodycam_P.pak en pakchunk99-Mods_UnBodycam_P.pak.disabled.
+
+4. Copie main.lua ici (cree les dossiers s'ils n'existent pas) :
+     <dossier du jeu>\Binaries\Win64\ue4ss\Mods\NoBlur\Scripts\main.lua
+   Exemple :
+     ...\Bodycam\Binaries\Win64\ue4ss\Mods\NoBlur\Scripts\main.lua
+
+5. Ouvre ...\Binaries\Win64\ue4ss\Mods\mods.txt et ajoute une ligne :
+     NoBlur : 1
+   (ne supprime pas les autres lignes : si un autre mod utilise deja "NoBlur",
+    laisse sa ligne telle quelle.)
+
+6. Lance le jeu.
+
+VERIFICATION
+------------
+...\Binaries\Win64\NoBlur_log.txt doit contenir :
+   BodyCam NoBlur - RE-UE4SS v4 - v1.1
+   [NoBlur] masque: ... Censor Face
+
+DESINSTALLATION
+---------------
+Supprime le PAK de Content\Paks, le dossier ue4ss\Mods\NoBlur et la ligne
+"NoBlur : 1" dans mods.txt.
+
+COMPATIBILITE
+-------------
+Build du 17/11/2026 (UE 5.5.4) uniquement. Client-side. A refaire apres une
+mise a jour du jeu qui modifie ces assets. Aucun fichier d'UnBodycam utilise.
+
+-------------------------------------------------------------------------
+ENGLISH
+-------------------------------------------------------------------------
+This archive contains ONLY the mod files: the PAK patch and main.lua.
+RE-UE4SS is NOT included (v4.0.0 recommended for UE 5.5). Use the
+"automatic" asset from this release if you need the one-click installer.
+
+1. Close the game.
+2. Copy pakchunk99-Mods_NoBlur_Updated_P.pak to <game>\Content\Paks\
+3. Rename any old pakchunk99-Mods_UnBodycam_P.pak to "...disabled".
+4. Copy main.lua to <game>\Binaries\Win64\ue4ss\Mods\NoBlur\Scripts\main.lua
+5. Add the line "NoBlur : 1" to <game>\Binaries\Win64\ue4ss\Mods\mods.txt
+6. Launch the game.
+
+Check <game>\Binaries\Win64\NoBlur_log.txt for "v1.1" and
+"[NoBlur] masque: ... Censor Face".
+
+Game build 17/11/2026 (UE 5.5.4) only. Client-side.

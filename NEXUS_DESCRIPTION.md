@@ -46,6 +46,10 @@ drag the game folder onto `Installer.bat`.
 Already using UE4SS? The installer keeps your `UE4SS.dll` and settings; it only adds
 `ue4ss\Mods\NoBlur` and appends `NoBlur : 1` to your existing `mods.txt`.
 
+A **manual version** containing only the mod files (PAK + Lua + instructions, no UE4SS, no
+installer) is also available on the GitHub release page:
+https://github.com/Zxldrok/BodyCam-NoBlur-Mod/releases/tag/v1.1
+
 ## Verification / troubleshooting
 
 - `Bodycam\Binaries\Win64\ue4ss\UE4SS.log` — must be fresh and show `Starting Lua mod 'NoBlur'`.
