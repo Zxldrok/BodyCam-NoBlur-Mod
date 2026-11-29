@@ -1,4 +1,4 @@
-BODYCAM - NO BLUR / FACE CENSOR REMOVAL - v1.0
+BODYCAM - NO BLUR / FACE CENSOR REMOVAL - v1.1
 
 INSTALLATION EN 3 ETAPES
 -----------------------
@@ -14,8 +14,12 @@ Tu peux aussi glisser le dossier du jeu directement sur Installer.bat.
 
 Si tu as deja UE4SS : le programme garde tes reglages et ajoute juste le mod NoBlur.
 
+v1.1 : le masque est re-applique a chaque scan (2,5 s) et a chaque changement
+de map. L'effet ne revient plus au match suivant.
+
 Verification (si tu veux) :
-  Bodycam\Binaries\Win64\NoBlur_log.txt doit contenir "masque: ... Censor Face"
+  Bodycam\Binaries\Win64\NoBlur_log.txt doit contenir "v1.1" et
+  "masque: ... Censor Face"
 
 Desinstallation : relance Installer.bat n'est pas prevu ; supprime simplement
 le PAK de Content\Paks, le dossier NoBlur de ue4ss\Mods et la ligne

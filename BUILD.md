@@ -89,4 +89,4 @@ Files/
   UE4SS/...          (official RE-UE4SS v4.0.0 contents, plus Mods/NoBlur/Scripts/main.lua)
 ```
 
-Compress the **contents** of that folder into `NoBlur_Updated_v1_0.zip`. Do not nest a ZIP inside the ZIP.
+Compress the **contents** of that folder into `NoBlur_Updated_v1_1.zip`. Do not nest a ZIP inside the ZIP.
